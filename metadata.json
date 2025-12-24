@@ -1,0 +1,8 @@
+{
+  "name": "Cyberotic - Sextortion Detector",
+  "description": "A privacy-focused tool utilizing AI to analyze messages and chat logs for signs of sextortion, providing risk assessments and safety advice.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
